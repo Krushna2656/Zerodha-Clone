@@ -1,0 +1,108 @@
+.sell-window-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.sell-window {
+  width: 420px;
+  max-width: 90%;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.18);
+  overflow: hidden;
+}
+
+.sell-window-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 22px;
+  border-bottom: 1px solid #eee;
+}
+
+.sell-window-header h4 {
+  margin: 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.sell-window-header button {
+  border: none;
+  background: none;
+  font-size: 27px;
+  color: #777;
+  cursor: pointer;
+}
+
+.sell-window-body {
+  padding: 25px 22px;
+}
+
+.sell-inputs {
+  display: flex;
+  gap: 15px;
+}
+
+.sell-inputs fieldset {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 5px 10px;
+}
+
+.sell-inputs legend {
+  font-size: 12px;
+  color: #777;
+  padding: 0 5px;
+}
+
+.sell-inputs input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  padding: 5px 0;
+}
+
+.sell-total {
+  margin: 22px 0 0;
+  font-size: 14px;
+  color: #555;
+  text-align: right;
+}
+
+.sell-window-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 15px 22px;
+  border-top: 1px solid #eee;
+}
+
+.sell-window-footer button {
+  border: none;
+  border-radius: 5px;
+  padding: 10px 22px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.sell-cancel-btn {
+  background: #eee;
+  color: #444;
+}
+
+.sell-confirm-btn {
+  background: #df514c;
+  color: #fff;
+}
+
+.sell-confirm-btn:hover {
+  background: #c93e39;
+}
