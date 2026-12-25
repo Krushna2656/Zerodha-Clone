@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { Link, useNavigate } from "react-router-dom";
+import { API_URL } from "../../config";
 
 function Signup() {
   const navigate = useNavigate();
@@ -51,7 +52,7 @@ function Signup() {
     try {
       setIsLoading(true);
 
-      const response = await fetch("http://localhost:3002/signup", {
+      const response = await fetch(`${API_URL}/signup`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

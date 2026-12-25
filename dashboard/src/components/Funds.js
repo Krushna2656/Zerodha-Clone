@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import axios from "axios";
+import API from "../config";
 
 const Funds = () => {
   const [funds, setFunds] = useState({
@@ -11,7 +12,7 @@ const Funds = () => {
 
   useEffect(() => {
     axios
-      .get("http://localhost:3002/funds")
+      .get(`${API}/funds`)
       .then((res) => {
         console.log("Funds Data:", res.data);
         setFunds(res.data);

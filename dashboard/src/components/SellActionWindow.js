@@ -3,6 +3,7 @@ import React, { useState, useContext } from "react";
 import axios from "axios";
 import GeneralContext from "./GeneralContext";
 import "./SellActionWindow.css";
+import API from "../config";
 
 const SellActionWindow = ({ uid, price }) => {
   const [stockQuantity, setStockQuantity] = useState(1);
@@ -28,7 +29,7 @@ const SellActionWindow = ({ uid, price }) => {
     try {
       setIsSubmitting(true);
 
-      const response = await axios.post("http://localhost:3002/newOrder", {
+      const response = await axios.post(`${API}/newOrder`, {
         name: uid,
         qty: qty,
         price: sellingPrice,

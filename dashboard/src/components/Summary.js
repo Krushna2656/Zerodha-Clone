@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
 import axios from "axios";
+import API from "../config";
 
 const Summary = () => {
   const [allHoldings, setAllHoldings] = useState([]);
@@ -8,7 +9,7 @@ const Summary = () => {
   useEffect(() => {
     // Fetch logged-in user details
     axios
-      .get("http://localhost:3002/me", {
+      .get(`${API}/me`, {
         withCredentials: true,
       })
       .then((res) => {
@@ -20,7 +21,7 @@ const Summary = () => {
 
     // Fetch holdings
     axios
-      .get("http://localhost:3002/allHoldings")
+      .get(`${API}/allHoldings`)
       .then((res) => {
         setAllHoldings(res.data);
       })

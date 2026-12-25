@@ -1,6 +1,7 @@
 
 import React, { useState, useEffect } from "react";
 import axios from "axios";
+import API from "../config";
 
 const MarketData = () => {
   const [marketData, setMarketData] = useState([]);
@@ -9,7 +10,7 @@ const MarketData = () => {
 
   useEffect(() => {
     axios
-      .get("http://localhost:3002/market-data")
+      .get(`${API}/market-data`)
       .then((res) => {
         const data = res.data;
 

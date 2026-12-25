@@ -4,6 +4,7 @@ import axios from "axios";
 
 import Dashboard from "./Dashboard";
 import TopBar from "./TopBar";
+import API, { FRONTEND_URL } from "../config";
 
 const Home = () => {
   const [isAuthenticated, setIsAuthenticated] = useState(false);
@@ -13,7 +14,7 @@ const Home = () => {
     const verifyUser = async () => {
       try {
         const response = await axios.get(
-          "http://localhost:3002/me",
+          `${API}/me`,
           {
             withCredentials: true,
           }
@@ -25,7 +26,7 @@ const Home = () => {
       } catch (error) {
         console.log("Authentication failed:", error);
 
-        window.location.replace("http://localhost:3000/login");
+        window.location.replace(`${FRONTEND_URL}/login`);
       } finally {
         setIsLoading(false);
       }

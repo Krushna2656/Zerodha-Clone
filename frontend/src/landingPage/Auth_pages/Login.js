@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
+import { API_URL, DASHBOARD_URL } from "../../config";
 
 function Login() {
   const location = useLocation();
@@ -48,7 +49,7 @@ function Login() {
     setMessageType("");
 
     try {
-      const response = await fetch("http://localhost:3002/login", {
+      const response = await fetch(`${API_URL}/login`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -71,7 +72,7 @@ function Login() {
 
       // Open separate Dashboard application
       setTimeout(() => {
-        window.location.href = "http://localhost:3001/";
+        window.location.href = DASHBOARD_URL;
       }, 1000);
     } catch (error) {
       setMessage(error.message || "Something went wrong. Please try again.");

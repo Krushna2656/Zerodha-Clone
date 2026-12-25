@@ -1,13 +1,14 @@
 
 import React, { useState, useEffect } from "react";
 import axios from "axios";
+import API from "../config";
 
 const Positions = () => {
   const [allPositions, setAllPositions] = useState([]);
 
   useEffect(() => {
     axios
-      .get("http://localhost:3002/allPositions")
+      .get(`${API}/allPositions`)
       .then((res) => {
         console.log("Positions Data:", res.data);
         setAllPositions(res.data);

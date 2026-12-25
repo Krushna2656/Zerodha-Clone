@@ -2,6 +2,7 @@
 import React, { useState, useEffect, useCallback } from "react";
 import { Link } from "react-router-dom";
 import axios from "axios";
+import API from "../config";
 
 const Orders = () => {
   const [allOrders, setAllOrders] = useState([]);
@@ -9,7 +10,7 @@ const Orders = () => {
 
   const fetchOrders = useCallback(() => {
     axios
-      .get("http://localhost:3002/allOrders")
+      .get(`${API}/allOrders`)
       .then((res) => {
         setAllOrders(res.data);
       })

@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import axios from "axios";
+import API, { FRONTEND_URL } from "../config";
 
 const Menu = () => {
   const [selectedMenu, setSelectedMenu] = useState(0);
@@ -14,7 +15,7 @@ const Menu = () => {
   // Fetch logged-in user details
   useEffect(() => {
     axios
-      .get("http://localhost:3002/me", {
+      .get(`${API}/me`, {
         withCredentials: true,
       })
       .then((res) => {
@@ -70,14 +71,14 @@ const Menu = () => {
       setIsLoggingOut(true);
 
       await axios.post(
-        "http://localhost:3002/logout",
+        `${API}/logout`,
         {},
         {
           withCredentials: true,
         },
       );
 
-      window.location.href = "http://localhost:3000/login";
+      window.location.href = `${FRONTEND_URL}/login`;
     } catch (error) {
       console.log("Logout Error:", error);
       alert("Logout failed. Please try again.");
