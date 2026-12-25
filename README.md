@@ -34,33 +34,88 @@ Explore the deployed application:
   <img
     src="https://github.com/user-attachments/assets/4471bad7-2c15-4406-a963-ed3f2bdd3c47"
     width="100%"
-    alt="Zerodha Clone Screenshot"
+    alt="Landing Page"
   />
 </p>
 
 
 ### 2. Trading Dashboard
 
-<!-- SPACE FOR IMAGE: Add screenshots/trading-dashboard.png -->
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/58f7d976-f095-4733-bb54-bcd832581d78"
+    width="100%"
+    alt="Zerodha Clone Trading Dashboard"
+  />
+</p>
+
 
 ### 3. Watchlist & Market Overview
 
-<!-- SPACE FOR IMAGE: Add screenshots/watchlist.png -->
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/9580b6ff-bb01-4720-985f-6c0dca010ce8"
+    width="100%"
+    alt="Zerodha Clone Watchlist and Market Overview"
+  />
+</p>
+
 
 ### 4. Holdings & Portfolio
 
-<!-- SPACE FOR IMAGE: Add screenshots/holdings.png -->
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/42403a91-875c-49c4-9755-929873414d83"
+    width="100%"
+    alt="Zerodha Clone Holdings and Portfolio"
+  />
+</p>
 
 ### 5. Positions & Orders
 
-<!-- SPACE FOR IMAGE: Add screenshots/positions.png -->
+#### Positions
 
-<!-- SPACE FOR IMAGE: Add screenshots/orders.png -->
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/d4fa1a17-b676-4e3e-ac29-23a8869e797e"
+    width="100%"
+    alt="Zerodha Clone Positions"
+  />
+</p>
+
+#### Orders
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/d833a242-d496-4f6d-bd8c-c70295f31615"
+    width="100%"
+    alt="Zerodha Clone Orders"
+  />
+</p>
 
 ### 6. User Authentication
 
-<!-- SPACE FOR IMAGE: Add screenshots/login.png and screenshots/signup.png -->
 
+#### Signup Page
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/a61bc99c-0142-4e88-b806-4c13a50e34d8"
+    width="100%"
+    alt="Zerodha Clone Signup Page"
+  />
+</p>
+
+#### Login Page
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/47b750fd-008f-4ff4-8b52-d0bb30f8eca3"
+    width="100%"
+    alt="Zerodha Clone Login Page"
+  />
+</p>
 ---
 
 ## 📌 Project Overview
