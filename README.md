@@ -30,7 +30,14 @@ Explore the deployed application:
 
 ### 1. Landing Page
 
-<!-- SPACE FOR IMAGE: Add screenshots/landing-page.png -->
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/4471bad7-2c15-4406-a963-ed3f2bdd3c47"
+    width="100%"
+    alt="Zerodha Clone Screenshot"
+  />
+</p>
+
 
 ### 2. Trading Dashboard
 
