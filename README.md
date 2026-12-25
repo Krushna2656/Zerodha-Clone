@@ -78,19 +78,21 @@ Explore the deployed application:
 
 <p align="center">
   <img
-    src="https://github.com/user-attachments/assets/d4fa1a17-b676-4e3e-ac29-23a8869e797e"
+    src="https://github.com/user-attachments/assets/d833a242-d496-4f6d-bd8c-c70295f31615"
     width="100%"
-    alt="Zerodha Clone Positions"
+    alt="Zerodha Clone Orders"
   />
 </p>
+
+
 
 #### Orders
 
 <p align="center">
   <img
-    src="https://github.com/user-attachments/assets/d833a242-d496-4f6d-bd8c-c70295f31615"
+    src="https://github.com/user-attachments/assets/d4fa1a17-b676-4e3e-ac29-23a8869e797e"
     width="100%"
-    alt="Zerodha Clone Orders"
+    alt="Zerodha Clone Positions"
   />
 </p>
 
